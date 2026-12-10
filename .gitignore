@@ -1,0 +1,13 @@
+# CST Studio Suite solver caches, meshes, and temporary files
+*.bak
+*.lock
+*.log
+*/Model/3D/Model.mod
+*/ModelCache/
+*/Result/
+*/Temp/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
