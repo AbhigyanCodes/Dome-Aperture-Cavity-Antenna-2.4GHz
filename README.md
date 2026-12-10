@@ -10,7 +10,7 @@
 [![SLL Suppression](https://img.shields.io/badge/SLL_Suppression-4–6_dB-8957E5?style=flat-square)](#performance-benchmarks-24-ghz)
 [![Prototype BOM](https://img.shields.io/badge/Prototype_BOM-<_$8_USD-D29922?style=flat-square)](#hardware-prototyping--experimental-validation)
 
-[Overview](#overview--physical-mechanism) · [Visual Showcase](#visual-showcase) · [Specifications](#specifications--solver-setup) · [Benchmarks](#performance-benchmarks-24-ghz) · [Hardware & Testbed](#hardware-prototyping--experimental-validation) · [Repository Map](#repository-architecture)
+[Overview](#overview--physical-mechanism) · [Visual Showcase](#visual-showcase) · [Specifications](#specifications--solver-setup) · [Benchmarks](#performance-benchmarks-24-ghz) · [Hardware & Testbed](#hardware-prototyping--experimental-validation) · [Repository Map](#repository-architecture) · [Citation](#authors--citation)
 
 </div>
 
