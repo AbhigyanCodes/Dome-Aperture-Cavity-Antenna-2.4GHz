@@ -1,0 +1,7 @@
+Configuration,Dome_Height_hd,Target_HPBW_deg,Simulated_HPBW_deg,Directivity_dBi,SLL_dB,FB_Ratio_dB,Measured_HPBW_deg,SLL_Improvement_dB
+Reference_Flat_Cavity,0 (Flat),60,60,9.40,-11.0,8.5,62,Baseline
+Dome_Cavity_60deg,0.3R (18 mm),60,59,9.80,-15.0,11.2,60,4.0
+Dome_Cavity_45deg,0.45R (27 mm),45,45,10.21,-10.2,10.1,46,0.9
+Dome_Cavity_30deg,0.6R (36 mm),30,31,10.20,-10.9,12.0,33,4.1
+Parameter_Sweep_R1_61_to_76_Phi0,Swept (R1=61..76),60,59.6,9.80,-17.1,N/A,N/A,N/A
+Parameter_Sweep_R1_61_to_76_Phi90,Swept (R1=61..76),60,61.2,9.75,-17.8,N/A,N/A,N/A

@@ -1,0 +1,13 @@
+Parameter,Reference_Cavity,Proposed_Dome_Cavity,Notes
+Operating_Frequency,2.4 GHz,2.4 GHz,ISM band target frequency
+Cavity_Radius_R,60 mm,60 mm,Cylindrical conducting cavity inner radius
+Cavity_Length_L,300 mm,300 mm,Nominal cavity length
+Wall_Thickness_t,1 mm,1 mm,Metallic cavity wall thickness
+Dome_Radius_Rᵈ,N/A,60 mm,Hemispherical dome radius matched to R
+Dome_Height_hᵈ,0 mm (Flat),18–36 mm (0.3R–0.6R),"Parameterized via hᵈ = κ·R (κ ∈ [0.3, 0.6])"
+Radiator_Offset_from_Base,295 mm,295 mm,2.4 GHz microstrip patch feed position
+Cavity_and_Dome_Material,Aluminum (PEC),Aluminum (PEC),Conducting enclosure and dome shell
+Radiator_Conductor,Copper (35 μm),Copper (35 μm),Patch radiator trace thickness
+Substrate_Material,"FR-4 (εᵣ = 4.3, tan δ = 0.02)","FR-4 (εᵣ = 4.3, tan δ = 0.02)",Patch antenna dielectric substrate
+CST_Frequency_Sweep,2.2–2.6 GHz,2.2–2.6 GHz,Frequency-Domain Solver with discrete port and open boundaries
+CST_Mesh_and_Refinement,λ/25 (4 adaptive passes),λ/25 (4 adaptive passes),Fine meshing at 2.4 GHz near dome curvature
